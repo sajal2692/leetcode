@@ -1,30 +1,30 @@
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: List[List[int]]) -> bool:
-        course_to_pre = {i: [] for i in range(numCourses)}
-        for pair in prerequisites:
-            course, pre = pair
-            course_to_pre[course].append(pre)
         
-        visited = set()
-
-        def dfs(course):
-            if course in visited:
+        def dfs(node):
+            if node in path:
                 return False
-            if course_to_pre == []:
+            if node in visited:
                 return True
-            
-            visited.add(course)
-            for pre in course_to_pre[course]:
-                if not dfs(pre):
+            visited.add(node)
+            path.add(node)
+            for nei in adj[node]:
+                if not dfs(nei):
                     return False
-            visited.remove(course)
-            course_to_pre[course] = []
-
+            path.remove(node)
             return True
         
+        adj = {}
+        for i in range(numCourses):
+            adj[i] = []
+        for edge in prerequisites:
+            s, d = edge
+            adj[s].append(d)
+        
+        visited = set()
+        path = set()
+
         for i in range(numCourses):
             if not dfs(i):
                 return False
         return True
-
-
