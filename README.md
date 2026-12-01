@@ -233,6 +233,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0721-accounts-merge](https://github.com/sajal2692/leetcode/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/sajal2692/leetcode/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/sajal2692/leetcode/tree/master/0778-swim-in-rising-water) |
+| [1462-course-schedule-iv](https://github.com/sajal2692/leetcode/tree/master/1462-course-schedule-iv) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -256,6 +257,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0778-swim-in-rising-water](https://github.com/sajal2692/leetcode/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/sajal2692/leetcode/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sajal2692/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1462-course-schedule-iv](https://github.com/sajal2692/leetcode/tree/master/1462-course-schedule-iv) |
 ## Backtracking
 |  |
 | ------- |
@@ -322,6 +324,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0210-course-schedule-ii](https://github.com/sajal2692/leetcode/tree/master/0210-course-schedule-ii) |
 | [0684-redundant-connection](https://github.com/sajal2692/leetcode/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/sajal2692/leetcode/tree/master/0743-network-delay-time) |
+| [1462-course-schedule-iv](https://github.com/sajal2692/leetcode/tree/master/1462-course-schedule-iv) |
 | [1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree](https://github.com/sajal2692/leetcode/tree/master/1489-find-critical-and-pseudo-critical-edges-in-minimum-spanning-tree) |
 | [1514-path-with-maximum-probability](https://github.com/sajal2692/leetcode/tree/master/1514-path-with-maximum-probability) |
 ## Topological Sort
@@ -329,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0207-course-schedule](https://github.com/sajal2692/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sajal2692/leetcode/tree/master/0210-course-schedule-ii) |
+| [1462-course-schedule-iv](https://github.com/sajal2692/leetcode/tree/master/1462-course-schedule-iv) |
 ## Combinatorics
 |  |
 | ------- |
