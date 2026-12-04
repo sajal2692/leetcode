@@ -1,11 +1,10 @@
 class Solution:
     def findTargetSumWays(self, nums: List[int], target: int) -> int:
-        cache = {}
-        def dfs(i, csum):
-            if i == len(nums):
-                return 1 if csum == target else 0
-            if (i,csum) in cache:
-                return cache[(i,csum)]
-            cache[(i, csum)] = dfs(i+1, csum+nums[i]) + dfs(i+1, csum-nums[i])
-            return cache[(i, csum)]
-        return dfs(0,0)
+        dp = {0: 1}
+        for n in nums:
+            next_dp = defaultdict(int)
+            for k,v in dp.items():
+                next_dp[k+n] = next_dp[k+n] + v
+                next_dp[k-n] = next_dp[k-n] + v
+            dp = next_dp
+        return dp[target]
