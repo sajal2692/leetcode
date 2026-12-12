@@ -44,6 +44,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0978-longest-turbulent-subarray](https://github.com/sajal2692/leetcode/tree/master/0978-longest-turbulent-subarray) |
 | [0994-rotting-oranges](https://github.com/sajal2692/leetcode/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/sajal2692/leetcode/tree/master/1046-last-stone-weight) |
+| [1049-last-stone-weight-ii](https://github.com/sajal2692/leetcode/tree/master/1049-last-stone-weight-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/sajal2692/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1514-path-with-maximum-probability](https://github.com/sajal2692/leetcode/tree/master/1514-path-with-maximum-probability) |
 | [1582-design-browser-history](https://github.com/sajal2692/leetcode/tree/master/1582-design-browser-history) |
@@ -154,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0474-ones-and-zeroes](https://github.com/sajal2692/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/sajal2692/leetcode/tree/master/0494-target-sum) |
 | [0978-longest-turbulent-subarray](https://github.com/sajal2692/leetcode/tree/master/0978-longest-turbulent-subarray) |
+| [1049-last-stone-weight-ii](https://github.com/sajal2692/leetcode/tree/master/1049-last-stone-weight-ii) |
 ## Memoization
 |  |
 | ------- |
@@ -451,10 +453,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0416-partition-equal-subset-sum](https://github.com/sajal2692/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/sajal2692/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/sajal2692/leetcode/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/sajal2692/leetcode/tree/master/1049-last-stone-weight-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/sajal2692/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/sajal2692/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/sajal2692/leetcode/tree/master/0494-target-sum) |
+| [1049-last-stone-weight-ii](https://github.com/sajal2692/leetcode/tree/master/1049-last-stone-weight-ii) |
 <!---LeetCode Topics End-->
