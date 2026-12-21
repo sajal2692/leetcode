@@ -152,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0062-unique-paths](https://github.com/sajal2692/leetcode/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/sajal2692/leetcode/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/sajal2692/leetcode/tree/master/0070-climbing-stairs) |
+| [0072-edit-distance](https://github.com/sajal2692/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/sajal2692/leetcode/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/sajal2692/leetcode/tree/master/0198-house-robber) |
 | [0416-partition-equal-subset-sum](https://github.com/sajal2692/leetcode/tree/master/0416-partition-equal-subset-sum) |
@@ -376,6 +377,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sajal2692/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/sajal2692/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0072-edit-distance](https://github.com/sajal2692/leetcode/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/sajal2692/leetcode/tree/master/0115-distinct-subsequences) |
 | [0125-valid-palindrome](https://github.com/sajal2692/leetcode/tree/master/0125-valid-palindrome) |
 | [0208-implement-trie-prefix-tree](https://github.com/sajal2692/leetcode/tree/master/0208-implement-trie-prefix-tree) |
