@@ -163,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0978-longest-turbulent-subarray](https://github.com/sajal2692/leetcode/tree/master/0978-longest-turbulent-subarray) |
 | [0983-minimum-cost-for-tickets](https://github.com/sajal2692/leetcode/tree/master/0983-minimum-cost-for-tickets) |
 | [1049-last-stone-weight-ii](https://github.com/sajal2692/leetcode/tree/master/1049-last-stone-weight-ii) |
+| [1092-shortest-common-supersequence](https://github.com/sajal2692/leetcode/tree/master/1092-shortest-common-supersequence) |
 ## Memoization
 |  |
 | ------- |
@@ -389,6 +390,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0424-longest-repeating-character-replacement](https://github.com/sajal2692/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0474-ones-and-zeroes](https://github.com/sajal2692/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0721-accounts-merge](https://github.com/sajal2692/leetcode/tree/master/0721-accounts-merge) |
+| [1092-shortest-common-supersequence](https://github.com/sajal2692/leetcode/tree/master/1092-shortest-common-supersequence) |
 ## Greedy
 |  |
 | ------- |
@@ -476,4 +478,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0518-coin-change-ii](https://github.com/sajal2692/leetcode/tree/master/0518-coin-change-ii) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1092-shortest-common-supersequence](https://github.com/sajal2692/leetcode/tree/master/1092-shortest-common-supersequence) |
 <!---LeetCode Topics End-->
