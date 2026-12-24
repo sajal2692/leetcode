@@ -66,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sajal2692/leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/sajal2692/leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0295-find-median-from-data-stream](https://github.com/sajal2692/leetcode/tree/master/0295-find-median-from-data-stream) |
+| [0647-palindromic-substrings](https://github.com/sajal2692/leetcode/tree/master/0647-palindromic-substrings) |
 | [0876-middle-of-the-linked-list](https://github.com/sajal2692/leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sajal2692/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Simulation
@@ -162,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0474-ones-and-zeroes](https://github.com/sajal2692/leetcode/tree/master/0474-ones-and-zeroes) |
 | [0494-target-sum](https://github.com/sajal2692/leetcode/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/sajal2692/leetcode/tree/master/0518-coin-change-ii) |
+| [0647-palindromic-substrings](https://github.com/sajal2692/leetcode/tree/master/0647-palindromic-substrings) |
 | [0978-longest-turbulent-subarray](https://github.com/sajal2692/leetcode/tree/master/0978-longest-turbulent-subarray) |
 | [0983-minimum-cost-for-tickets](https://github.com/sajal2692/leetcode/tree/master/0983-minimum-cost-for-tickets) |
 | [1049-last-stone-weight-ii](https://github.com/sajal2692/leetcode/tree/master/1049-last-stone-weight-ii) |
@@ -392,6 +394,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0269-alien-dictionary](https://github.com/sajal2692/leetcode/tree/master/0269-alien-dictionary) |
 | [0424-longest-repeating-character-replacement](https://github.com/sajal2692/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0474-ones-and-zeroes](https://github.com/sajal2692/leetcode/tree/master/0474-ones-and-zeroes) |
+| [0647-palindromic-substrings](https://github.com/sajal2692/leetcode/tree/master/0647-palindromic-substrings) |
 | [0721-accounts-merge](https://github.com/sajal2692/leetcode/tree/master/0721-accounts-merge) |
 | [1092-shortest-common-supersequence](https://github.com/sajal2692/leetcode/tree/master/1092-shortest-common-supersequence) |
 ## Greedy
